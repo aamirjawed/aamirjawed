@@ -1,27 +1,188 @@
+
+<!-- ==================== PROFILE HEADER ==================== -->
+
 <h1 align="center">Hi 👋, I'm Md Aamir Jawed</h1>
-<h3 align="center">A passionate Full Stack Developer from India</h3>
-<img align="right" alt="coding" width="300" src="https://repository-images.githubusercontent.com/462900780/0a10af70-6cbf-46df-9071-0ff586a3b1d6">
 
-- 🌱 I’m currently learning **AWS**
+<h3 align="center">
+  Software Engineer | React.js | Next.js | Node.js | Full Stack Development
+</h3>
 
-- 💬 Ask me about **React, JavaScript, Redux, AWS, Java, Node, Express, MongoDB, SQL**
-
-- 📫 How to reach me **aamirjawed.muz@gmail.com**
-
-- ⚡ Fun fact **I think you think I am a good developer. Yeah, you are right.**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/md-aamir-jawed-76a462230" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="md-aamir-jawed-76a462230" height="30" width="40" /></a>
-<a href="https://instagram.com/_aamirjawed" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="_aamirjawed" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/aamirjawed" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="aamirjawed" height="30" width="40" /></a>
+<p align="center">
+  Building scalable web applications, intuitive user interfaces, and reliable backend systems.
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="center"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </p>
+<p align="center">
+  <a href="https://aamirjawed.in" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-0A66C2?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+  <a href="https://linkedin.com/in/md-aamir-jawed-76a462230" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:aamirjawed.muz@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=aamirjawed&show_icons=true&locale=en&layout=compact" alt="aamirjawed" /></p>
+---
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=aamirjawed&show_icons=true&locale=en" alt="aamirjawed" /></p>
+<!-- ==================== ABOUT ME ==================== -->
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=aamirjawed&" alt="aamirjawed" /></p>
+## 👨‍💻 About Me
+
+I'm a Software Engineer with **1.5+ years of professional experience** building and delivering web applications.
+
+My primary expertise is frontend engineering with React.js, while actively working across the full stack to build complete, production-oriented applications.
+
+- 💼 Working as a **Software Engineer**.
+- ⚛️ Strong foundation in React.js, JavaScript, Next.js and TypeScript.
+- 🔧 Building backend services and REST APIs using Node.js and Express.js.
+- 🗄️ Working with relational and NoSQL databases.
+- 🏗️ Interested in system design, backend architecture and scalable applications.
+- 🚀 Experienced in delivering client-facing applications and product features.
+- 🌱 Continuously improving my skills in backend engineering and system architecture.
+
+I enjoy solving practical engineering problems, writing maintainable code, and turning ideas into working products.
+
+---
+
+<!-- ==================== TECH STACK ==================== -->
+
+## 🛠️ Tech Stack
+
+### Frontend Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,redux,tailwind,bootstrap" />
+</p>
+
+### Backend Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,prisma" />
+</p>
+
+### Databases
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb" />
+</p>
+
+### Tools & Platforms
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,postman,docker,aws,vercel,netlify" />
+</p>
+
+---
+
+<!-- ==================== FEATURED PROJECTS ==================== -->
+
+## 🚀 Featured Projects
+
+
+### 1. [Docbix – Online PDF & Document Tools](https://docbix.com)
+
+**Docbix** is a privacy-focused document utility platform designed to make everyday document operations simple, accessible, and secure.
+
+- Browser-based document processing with a privacy-first approach.
+- Focused on processing files locally without uploading documents to a server.
+- Simple and user-friendly interface for everyday document operations.
+- Built with performance, accessibility, and data privacy in mind.
+
+**Tech:** Next.js, React.js, JavaScript
+
+🔗 **Product:** [Docbix – Online PDF & Document Tools](https://docbix.com)
+
+
+### 2. AI Short Drama
+
+An AI-powered short drama application focused on generating episodic storytelling experiences.
+
+- Mobile application concept with an accompanying dashboard.
+- AI-generated video storytelling.
+- Backend architecture for managing stories, episodes and media.
+- Focus on consistent characters and multilingual storytelling.
+
+**Tech:** React Native, Node.js, Express.js, Prisma, PostgreSQL
+
+### 3. Personal Portfolio & Freelance Development
+
+My portfolio showcasing web development and software solutions.
+
+- Business websites and landing pages.
+- Custom web applications and admin dashboards.
+- Responsive frontend development.
+- SEO-focused website development.
+
+**Tech:** Next.js, React.js, JavaScript
+
+🔗 [Visit Portfolio](https://aamirjawed.in/)
+
+---
+
+<!-- ==================== GITHUB STATISTICS ==================== -->
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=aamirjawed&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"
+    height="165"
+    alt="GitHub statistics"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=aamirjawed&layout=compact&theme=tokyonight&hide_border=true"
+    height="165"
+    alt="Most used languages"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com?user=aamirjawed&theme=tokyonight&hide_border=true"
+    alt="GitHub contribution streak"
+  />
+</p>
+
+---
+
+<!-- ==================== CONTRIBUTIONS ==================== -->
+
+## 🐍 Contribution Activity
+
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/aamirjawed/aamirjawed/output/github-contribution-grid-snake-dark.svg"
+    alt="GitHub contribution animation"
+  />
+</p>
+
+---
+
+<!-- ==================== CONNECT ==================== -->
+
+## 🤝 Let's Connect
+
+I'm always interested in connecting with developers, discussing engineering challenges, and exploring interesting software projects.
+
+<p align="center">
+  <a href="https://linkedin.com/in/md-aamir-jawed-76a462230">
+    LinkedIn
+  </a>
+  •
+  <a href="https://aamirjawed.in">
+    Portfolio
+  </a>
+  •
+  <a href="mailto:aamirjawed.muz@gmail.com">
+    Email
+  </a>
+  •
+  <a href="https://www.leetcode.com/aamirjawed">
+    LeetCode
+  </a>
+</p>
+
+<p align="center">
+  <i>Building, learning, and improving — one commit at a time.</i>
+</p>
