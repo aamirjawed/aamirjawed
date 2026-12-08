@@ -31,7 +31,9 @@
 
 I'm a Software Engineer with **1.5+ years of professional experience** building and delivering web applications.
 
-My primary expertise is frontend engineering with React.js, while actively working across the full stack to build complete, production-oriented applications.
+I work across the full stack, developing scalable web applications, backend services, REST APIs, and database-driven solutions using JavaScript, TypeScript, React.js, Node.js, and Express.js.
+
+My experience includes application development, API design, authentication, database operations, third-party integrations, and performance optimization, with a focus on building maintainable and reliable software.
 
 - 💼 Working as a **Software Engineer**.
 - ⚛️ Strong foundation in React.js, JavaScript, Next.js and TypeScript.
