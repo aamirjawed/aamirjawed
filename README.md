@@ -29,7 +29,7 @@
 
 ## 👨‍💻 About Me
 
-I'm a Software Engineer with **1.5+ years of professional experience** building and delivering web applications.
+I'm a Software Engineer with **2+ years of professional experience** building and delivering web applications.
 
 I work across the full stack, developing scalable web applications, backend services, REST APIs, and database-driven solutions using JavaScript, TypeScript, React.js, Node.js, and Express.js.
 
@@ -77,50 +77,81 @@ I enjoy solving practical engineering problems, writing maintainable code, and t
 
 ---
 
+---
+
 <!-- ==================== FEATURED PROJECTS ==================== -->
 
 ## 🚀 Featured Projects
 
+### 1. TicketFlow — Event Ticketing & Attendance Management Platform
 
-### 1. [Docbix – Online PDF & Document Tools](https://docbix.com)
+An end-to-end event ticketing platform built to manage **ticket bookings, payment processing, QR-based verification, and attendee check-ins**.
 
-**Docbix** is a privacy-focused document utility platform designed to make everyday document operations simple, accessible, and secure.
+**Key Features & Engineering Contributions**
+- Integrated **Razorpay payment gateway** for online ticket payments.
+- Implemented **MongoDB transactions** for reliable ticket inventory management.
+- Developed **HMAC-signed QR tokens** for secure ticket validation.
+- Built QR-based check-in functionality for attendee entry and verification.
+- Connected booking, payment, inventory, and check-in workflows into a unified platform.
 
-- Browser-based document processing with a privacy-first approach.
-- Focused on processing files locally without uploading documents to a server.
-- Simple and user-friendly interface for everyday document operations.
-- Built with performance, accessibility, and data privacy in mind.
+**Engineering Focus:** Payment Integration · Database Transactions · API Development · Secure QR Validation
 
-**Tech:** Next.js, React.js, JavaScript
-
-🔗 **Product:** [Docbix – Online PDF & Document Tools](https://docbix.com)
-
-
-### 2. AI Short Drama
-
-An AI-powered short drama application focused on generating episodic storytelling experiences.
-
-- Mobile application concept with an accompanying dashboard.
-- AI-generated video storytelling.
-- Backend architecture for managing stories, episodes and media.
-- Focus on consistent characters and multilingual storytelling.
-
-**Tech:** React Native, Node.js, Express.js, Prisma, PostgreSQL
-
-### 3. Personal Portfolio & Freelance Development
-
-My portfolio showcasing web development and software solutions.
-
-- Business websites and landing pages.
-- Custom web applications and admin dashboards.
-- Responsive frontend development.
-- SEO-focused website development.
-
-**Tech:** Next.js, React.js, JavaScript
-
-🔗 [Visit Portfolio](https://aamirjawed.in/)
+**Tech Stack:** React.js · Next.js · Node.js · Express.js · MongoDB · REST APIs · Razorpay
 
 ---
+
+### 2. [Docbix — Privacy-First Document Processing Platform](https://docbix.com)
+
+Built and launched **Docbix**, a browser-based document utility platform that enables users to process PDFs and images locally without unnecessarily uploading sensitive files to external servers.
+
+**Key Features & Engineering Contributions**
+- Developed multiple document-processing tools for **merging, splitting, rotating, compressing, editing, signing, and converting files**.
+- Implemented **client-side file processing** to keep document operations within the browser.
+- Built a unified, responsive interface for accessing document utilities.
+- Focused on **privacy, performance, and user experience** throughout product development.
+- Independently developed and launched the product publicly.
+
+**Engineering Focus:** Product Development · Browser APIs · Client-Side Processing · Privacy-First Architecture
+
+**Tech Stack:** Next.js · React.js · JavaScript · Browser APIs
+
+🔗 **Live Product:** [docbix.com](https://docbix.com)
+
+---
+
+### 3. SpinX — Real-Time Interactive Spin Wheel Platform
+
+Developed a real-time interactive spin-wheel platform featuring a **live presenter experience and dynamic content management**.
+
+**Key Features & Engineering Contributions**
+- Developed an interactive spin-wheel experience.
+- Built a dedicated **live presenter view** for interactive sessions.
+- Created an **admin content editor** for managing dynamic content.
+- Implemented real-time communication using **Socket.io**.
+- Integrated MongoDB for data persistence and content management.
+
+**Engineering Focus:** Real-Time Systems · WebSocket Communication · Dynamic Content Management
+
+**Tech Stack:** Next.js · React.js · Node.js · Socket.io · MongoDB · JavaScript
+
+---
+
+### 4. AI Short Drama — Short-Drama Streaming Platform
+
+Developed a short-drama streaming platform inspired by OTT applications like JioHotstar, featuring a **mobile viewing experience and an administrative dashboard for managing drama content**.
+
+**Key Features & Engineering Contributions**
+- Developed a **React Native mobile application** for browsing and streaming short dramas.
+- Built an **admin dashboard** to upload, manage, and organize drama content.
+- Implemented content management workflows connecting dashboard uploads with the mobile application.
+- Developed **on-demand video streaming and episodic content consumption** experiences.
+- Worked across frontend and backend functionality to support content publishing and viewing workflows.
+
+**Engineering Focus:** Video Streaming · Content Management System (CMS) · Mobile Application Development · Full Stack Development
+
+**Tech Stack:** React Native · React.js · Node.js · Express.js · MongoDB
+
+
 
 <!-- ==================== GITHUB STATISTICS ==================== -->
 
